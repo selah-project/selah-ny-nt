@@ -1,0 +1,239 @@
+{:lang :ny,
+ :book :1-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἐὰν" "ngati"]
+   ["ταῖς" "[chiz.]"]
+   ["γλώσσαις" "malilime"]
+   ["τῶν" "[chiz.]"]
+   ["ἀνθρώπων" "anthu"]
+   ["λαλῶ" "ndimalankhula"]
+   ["καὶ" "ndi"]
+   ["τῶν" "[chiz.]"]
+   ["ἀγγέλων," "angelo"]
+   ["ἀγάπην" "chikondi"]
+   ["δὲ" "koma"]
+   ["μὴ" "si"]
+   ["ἔχω," "ndili nazo"]
+   ["γέγονα" "ndakhala"]
+   ["χαλκὸς" "chitsulo"]
+   ["ἠχῶν" "chophulika"]
+   ["ἢ" "kapena"]
+   ["κύμβαλον" "kymbalo"]
+   ["ἀλαλάζον." "kulira"]],
+  2
+  [["καὶ" "ndipo"]
+   ["ἐὰν" "ngati"]
+   ["ἔχω" "ndili nazo"]
+   ["προφητείαν" "uneneri"]
+   ["καὶ" "ndi"]
+   ["εἰδῶ" "ndidziwa"]
+   ["τὰ" "[chiz.]"]
+   ["μυστήρια" "zinsinsi"]
+   ["πάντα" "zonse"]
+   ["καὶ" "ndi"]
+   ["πᾶσαν" "yathunthu"]
+   ["τὴν" "[chiz.]"]
+   ["γνῶσιν," "chidziwitso"]
+   ["καὶ" "ndipo"]
+   ["ἐὰν" "ngati"]
+   ["ἔχω" "ndili nazo"]
+   ["πᾶσαν" "yathunthu"]
+   ["τὴν" "[chiz.]"]
+   ["πίστιν" "chikhulupiriro"]
+   ["ὥστε" "kotero kuti"]
+   ["ὄρη" "mapiri"]
+   ["μεθιστάναι," "kusunthitsa"]
+   ["ἀγάπην" "chikondi"]
+   ["δὲ" "koma"]
+   ["μὴ" "si"]
+   ["ἔχω," "ndili nazo"]
+   ["οὐθέν" "kanthu"]
+   ["εἰμι." "ndine"]],
+  3
+  [["καὶ" "ndipo"]
+   ["ἐὰν" "ngati"]
+   ["ψωμίσω" "ndidzapereka chakudya"]
+   ["πάντα" "zonse"]
+   ["τὰ" "[chiz.]"]
+   ["ὑπάρχοντά" "zinthu zilipo"]
+   ["μου," "anga"]
+   ["καὶ" "ndipo"]
+   ["ἐὰν" "ngati"]
+   ["παραδῶ" "ndidzapereka"]
+   ["τὸ" "[chiz.]"]
+   ["σῶμά" "thupi"]
+   ["μου" "anga"]
+   ["ἵνα" "kuti"]
+   ["καυθήσομαι," "ndidzayaka"]
+   ["ἀγάπην" "chikondi"]
+   ["δὲ" "koma"]
+   ["μὴ" "si"]
+   ["ἔχω," "ndili nazo"]
+   ["οὐθὲν" "kanthu"]
+   ["ὠφελοῦμαι." "ndipindula"]],
+  4
+  [["ἡ" "[chiz.]"]
+   ["ἀγάπη" "chikondi"]
+   ["μακροθυμεῖ," "chimafera mtima"]
+   ["χρηστεύεται" "chichitira chifundo"]
+   ["ἡ" "[chiz.]"]
+   ["ἀγάπη," "chikondi"]
+   ["οὐ" "si"]
+   ["ζηλοῖ," "chenjeza"]
+   ["ἡ" "[chiz.]"]
+   ["ἀγάπη" "chikondi"]
+   ["οὐ" "si"]
+   ["περπερεύεται," "dzitama"]
+   ["οὐ" "si"]
+   ["φυσιοῦται," "kudzikuza"]],
+  5
+  [["οὐκ" "si"]
+   ["ἀσχημονεῖ," "chichitira manyazi"]
+   ["οὐ" "si"]
+   ["ζητεῖ" "chifunafuna"]
+   ["τὰ" "[chiz.]"]
+   ["ἑαυτῆς," "zake"]
+   ["οὐ" "si"]
+   ["παροξύνεται," "kuukiritsidwa mtima"]
+   ["οὐ" "si"]
+   ["λογίζεται" "kuganiza"]
+   ["τὸ" "[chiz.]"]
+   ["κακόν," "choipa"]],
+  6
+  [["οὐ" "si"]
+   ["χαίρει" "kondwera"]
+   ["ἐπὶ" "pa"]
+   ["τῇ" "[chiz.]"]
+   ["ἀδικίᾳ," "tsaololapo"]
+   ["συνχαίρει" "sangokondwera"]
+   ["δὲ" "koma"]
+   ["τῇ" "[chiz.]"]
+   ["ἀληθείᾳ·" "choonadi"]],
+  7
+  [["πάντα" "zonse"]
+   ["στέγει," "chimalola"]
+   ["πάντα" "zonse"]
+   ["πιστεύει," "chimakhulupirira"]
+   ["πάντα" "zonse"]
+   ["ἐλπίζει," "chimayembekezera"]
+   ["πάντα" "zonse"]
+   ["ὑπομένει." "chimapirira"]],
+  8
+  [["Ἡ" "[chiz.]"]
+   ["ἀγάπη" "chikondi"]
+   ["οὐδέποτε" "sikadagonjetsedwa"]
+   ["πίπτει·" "sigwa"]
+   ["εἴτε" "kwene"]
+   ["δὲ" "koma"]
+   ["προφητεῖαι," "zizindikiro"]
+   ["καταργηθήσονται·" "zidzatha"]
+   ["εἴτε" "kwene"]
+   ["γλῶσσαι," "malilime"]
+   ["παύσονται·" "adzayamba"]
+   ["εἴτε" "kwene"]
+   ["γνῶσις," "chidziwitso"]
+   ["καταργηθήσεται." "chidzatha"]],
+  9
+  [["ἐκ" "mu"]
+   ["μέρους" "gawo"]
+   ["γὰρ" "pakuti"]
+   ["γινώσκομεν" "timadziwa"]
+   ["καὶ" "ndi"]
+   ["ἐκ" "mu"]
+   ["μέρους" "gawo"]
+   ["προφητεύομεν·" "tinenera"]],
+  10
+  [["ὅταν" "pokadza"]
+   ["δὲ" "koma"]
+   ["ἔλθῃ" "idza"]
+   ["τὸ" "[chiz.]"]
+   ["τέλειον," "choleza"]
+   ["τὸ" "[chiz.]"]
+   ["ἐκ" "mu"]
+   ["μέρους" "gawo"]
+   ["καταργηθήσεται." "chidzatha"]],
+  11
+  [["ὅτε" "pamene"]
+   ["ἤμην" "ndinkali"]
+   ["νήπιος," "wamng'ono"]
+   ["ἐλάλουν" "ndinkayankhula"]
+   ["ὡς" "monga"]
+   ["νήπιος," "wamng'ono"]
+   ["ἐφρόνουν" "ndinkazengereza"]
+   ["ὡς" "monga"]
+   ["νήπιος," "wamng'ono"]
+   ["ἐλογιζόμην" "ndinkaganiza"]
+   ["ὡς" "monga"]
+   ["νήπιος·" "wamng'ono"]
+   ["ὅτε" "pamene"]
+   ["γέγονα" "ndakhala"]
+   ["ἀνήρ," "wamuna"]
+   ["κατήργηκα" "ndachotsa"]
+   ["τὰ" "[chiz.]"]
+   ["τοῦ" "[chiz.]"]
+   ["νηπίου." "wa wamng'ono"]],
+  12
+  [["βλέπομεν" "timapenya"]
+   ["γὰρ" "pakuti"]
+   ["ἄρτι" "tsopano"]
+   ["δι'" "mwa"]
+   ["ἐσόπτρου" "chidzindikiriro"]
+   ["ἐν" "mu"]
+   ["αἰνίγματι," "zinthu zobisika"]
+   ["τότε" "pamenepo"]
+   ["δὲ" "koma"]
+   ["πρόσωπον" "nkhope"]
+   ["πρὸς" "kwa"]
+   ["πρόσωπον·" "nkhope"]
+   ["ἄρτι" "tsopano"]
+   ["γινώσκω" "ndidziwa"]
+   ["ἐκ" "chochoka"]
+   ["μέρους," "gawo"]
+   ["τότε" "pamenepo"]
+   ["δὲ" "koma"]
+   ["ἐπιγνώσομαι" "ndidzadziwa"]
+   ["καθὼς" "monga"]
+   ["καὶ" "ndiponso"]
+   ["ἐπεγνώσθην." "ndinadziwika"]],
+  13
+  [["νυνὶ" "tsopano"]
+   ["δὲ" "koma"]
+   ["μένει" "imakhala"]
+   ["πίστις," "chikhulupiriro"]
+   ["ἐλπίς," "chiyembekezo"]
+   ["ἀγάπη," "chikondi"]
+   ["τὰ" "[chiz.]"]
+   ["τρία" "zitatu"]
+   ["ταῦτα·" "izi"]
+   ["μείζων" "yaikulu"]
+   ["δὲ" "koma"]
+   ["τούτων" "mwazi"]
+   ["ἡ" "[chiz.]"]
+   ["ἀγάπη." "chikondi"]]}}

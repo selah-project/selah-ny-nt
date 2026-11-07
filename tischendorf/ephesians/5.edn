@@ -1,0 +1,535 @@
+{:lang :ny,
+ :book :ephesians,
+ :chapter 5,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "54546fdaaca4db122a65fa0d197ff2cf599bbaea88517c548dcd0079ddd7b927"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z",
+  24 "2026-10-10T18:48:31.672440508Z",
+  25 "2026-10-10T18:48:31.672440508Z",
+  26 "2026-10-10T18:48:31.672440508Z",
+  27 "2026-10-10T18:48:31.672440508Z",
+  28 "2026-10-10T18:48:31.672440508Z",
+  29 "2026-10-10T18:48:31.672440508Z",
+  30 "2026-10-10T18:48:31.672440508Z",
+  31 "2026-10-10T18:48:31.672440508Z",
+  32 "2026-10-10T18:48:31.672440508Z",
+  33 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Γίνεσθε" "khaleni"]
+   ["οὖν" "chifukwa chake"]
+   ["μιμηταὶ" "otsanzira"]
+   ["τοῦ" "[chiz.]"]
+   ["θεοῦ," "Mulungu"]
+   ["ὡς" "monga"]
+   ["τέκνα" "ana"]
+   ["ἀγαπητά," "okondedwa"]],
+  2
+  [["καὶ" "ndipo"]
+   ["περιπατεῖτε" "yendani"]
+   ["ἐν" "m'dziro"]
+   ["ἀγάπῃ," "chikondi"]
+   ["καθὼς" "monga"]
+   ["καὶ" "komanso"]
+   ["ὁ" "[chiz.]"]
+   ["Χριστὸς" "Khristu"]
+   ["ἠγάπησεν" "anakonda"]
+   ["ὑμᾶς" "inu"]
+   ["καὶ" "ndipo"]
+   ["παρέδωκεν" "adadzipereka"]
+   ["ἑαυτὸν" "yekha"]
+   ["ὑπὲρ" "chifukwa cha"]
+   ["ἡμῶν" "ife"]
+   ["προσφορὰν" "nsembe"]
+   ["καὶ" "ndi"]
+   ["θυσίαν" "chophero"]
+   ["τῷ" "[chiz.]"]
+   ["θεῷ" "Mulungu"]
+   ["εἰς" "kuikhala"]
+   ["ὀσμὴν" "fungo"]
+   ["εὐωδίας." "lolimba"]],
+  3
+  [["Πορνεία" "chigololo"]
+   ["δὲ" "koma"]
+   ["καὶ" "ndiponso"]
+   ["ἀκαθαρσία" "chodetsa"]
+   ["πᾶσα" "chilichonse"]
+   ["ἢ" "kapena"]
+   ["πλεονεξία" "chuma chokonda"]
+   ["μηδὲ" "ndiponso"]
+   ["ὀνομαζέσθω" "chitchulidwe"]
+   ["ἐν" "mwa"]
+   ["ὑμῖν," "inu"]
+   ["καθὼς" "monga"]
+   ["πρέπει" "kuyenera"]
+   ["ἁγίοις," "oyera"]],
+  4
+  [["καὶ" "ndiponso"]
+   ["αἰσχρότης" "manyenedwe achisoni"]
+   ["ἢ" "kapena"]
+   ["μωρολογία" "mawu opusa"]
+   ["ἢ" "kapena"]
+   ["εὐτραπελία," "seko loipa"]
+   ["ἃ" "zimene"]
+   ["οὐκ" "si"]
+   ["ἀνῆκεν," "zikuyenera"]
+   ["ἀλλὰ" "koma"]
+   ["μᾶλλον" "malo mokhulupirika"]
+   ["εὐχαριστία." "chiyamiko"]],
+  5
+  [["τοῦτο" "ichichi"]
+   ["γὰρ" "pakuti"]
+   ["ἴστε" "mukudziwa"]
+   ["γινώσκοντες" "mukuzindikira"]
+   ["ὅτι" "kuti"]
+   ["πᾶς" "aliyense"]
+   ["πόρνος" "wachigololo"]
+   ["ἢ" "kapena"]
+   ["ἀκάθαρτος" "wodetsa"]
+   ["ἢ" "kapena"]
+   ["πλεονέκτης," "wokonda chuma"]
+   ["ὅ" "chimene"]
+   ["ἐστιν" "ndi"]
+   ["εἰδωλολάτρης," "mpembedzi wa mafano"]
+   ["οὐκ" "sili"]
+   ["ἔχει" "ali nayo"]
+   ["κληρονομίαν" "chilowa"]
+   ["ἐν" "mu"]
+   ["τῇ" "[chiz.]"]
+   ["βασιλείᾳ" "ufumu"]
+   ["τοῦ" "wa"]
+   ["Χριστοῦ" "Khristu"]
+   ["καὶ" "ndi"]
+   ["θεοῦ." "Mulungu"]],
+  6
+  [["μηδεὶς" "palibe munthu"]
+   ["ὑμᾶς" "inu"]
+   ["ἀπατάτω" "akakhorwe"]
+   ["κενοῖς" "mawu ochuluka"]
+   ["λόγοις," "mtima wake"]
+   ["διὰ" "chifukwa cha"]
+   ["ταῦτα" "zimenezi"]
+   ["γὰρ" "pakuti"]
+   ["ἔρχεται" "ikubwera"]
+   ["ἡ" "[chiz.]"]
+   ["ὀργὴ" "mkwiyo"]
+   ["τοῦ" "wa"]
+   ["θεοῦ" "Mulungu"]
+   ["ἐπὶ" "pa"]
+   ["τοὺς" "[chiz.]"]
+   ["υἱοὺς" "ana"]
+   ["τῆς" "a"]
+   ["ἀπειθείας." "kusamvera"]],
+  7
+  [["μὴ" "musakhale"]
+   ["οὖν" "chifukwa chake"]
+   ["γίνεσθε" "mmodzi"]
+   ["συνμέτοχοι" "oleza nawo"]
+   ["αὐτῶν·" "iwo"]],
+  8
+  [["ἦτε" "munali"]
+   ["γάρ" "pakuti"]
+   ["ποτε" "kale"]
+   ["σκότος," "mdima"]
+   ["νῦν" "tsopano"]
+   ["δὲ" "koma"]
+   ["φῶς" "kuwala"]
+   ["ἐν" "mwa"]
+   ["κυρίῳ·" "Ambuye"]
+   ["ὡς" "monga"]
+   ["τέκνα" "ana"]
+   ["φωτὸς" "kuwala"]
+   ["περιπατεῖτε" "yendani"]],
+  9
+  [["ὁ" "[chiz.]"]
+   ["γὰρ" "pakuti"]
+   ["καρπὸς" "chipatso"]
+   ["τοῦ" "cha"]
+   ["φωτὸς" "kuwala"]
+   ["ἐν" "m'dziro"]
+   ["πάσῃ" "yathunthu"]
+   ["ἀγαθωσύνῃ" "chifundo"]
+   ["καὶ" "ndiponso"]
+   ["δικαιοσύνῃ" "chilungamo"]
+   ["καὶ" "ndiponso"]
+   ["ἀληθείᾳ" "choonadi"]],
+  10
+  [["δοκιμάζοντες" "muyeserere"]
+   ["τί" "chiyani"]
+   ["ἐστιν" "icho"]
+   ["εὐάρεστον" "chikondweretsa"]
+   ["τῷ" "[chiz.]"]
+   ["κυρίῳ·" "Ambuye"]],
+  11
+  [["καὶ" "ndipo"]
+   ["μὴ" "musagwirizane"]
+   ["συνκοινωνεῖτε" "ntchito"]
+   ["τοῖς" "[chiz.]"]
+   ["ἔργοις" "zochita"]
+   ["τοῖς" "[chiz.]"]
+   ["ἀκάρποις" "zopanda chipatso"]
+   ["τοῦ" "za"]
+   ["σκότους," "mdima"]
+   ["μᾶλλον" "malo mokhulupirika"]
+   ["δὲ" "koma"]
+   ["καὶ" "ndiponso"]
+   ["ἐλέγχετε," "tsimikizirani"]],
+  12
+  [["τὰ" "[chiz.]"]
+   ["γὰρ" "chifukwa"]
+   ["κρυφῇ" "mobisika"]
+   ["γινόμενα" "zochitika"]
+   ["ὑπ'" "kwa"]
+   ["αὐτῶν" "iwo"]
+   ["αἰσχρόν" "chochititsa manyazi"]
+   ["ἐστιν" "ndi"]
+   ["καὶ" "ndi"]
+   ["λέγειν·" "kunena"]],
+  13
+  [["τὰ" "[chiz.]"]
+   ["δὲ" "koma"]
+   ["πάντα" "zinthu zonse"]
+   ["ἐλεγχόμενα" "zowululidwa"]
+   ["ὑπὸ" "kwa"]
+   ["τοῦ" "[chiz.]"]
+   ["φωτὸς" "kuwala"]
+   ["φανεροῦται," "kumaonekera"]
+   ["πᾶν" "chilichonse"]
+   ["γὰρ" "chifukwa"]
+   ["τὸ" "[chiz.]"]
+   ["φανερούμενον" "chimaonekera"]
+   ["φῶς" "kuwala"]
+   ["ἐστιν." "ndi"]],
+  14
+  [["διὸ" "choncho"]
+   ["λέγει," "amati"]
+   ["ἔγειρε," "dzuka"]
+   ["ὁ" "[chiz.]"]
+   ["καθεύδων," "wogona"]
+   ["καὶ" "ndi"]
+   ["ἀνάστα" "ukauke"]
+   ["ἐκ" "kuchokera"]
+   ["τῶν" "[chiz.]"]
+   ["νεκρῶν," "akufa"]
+   ["καὶ" "ndi"]
+   ["ἐπιφαύσει" "adzakuwunikira"]
+   ["σοι" "iwe"]
+   ["ὁ" "[chiz.]"]
+   ["Χριστός." "Khristu"]],
+  15
+  [["Βλέπετε" "Penyerani"]
+   ["οὖν" "choncho"]
+   ["ἀκριβῶς" "molondola"]
+   ["πῶς" "momwe"]
+   ["περιπατεῖτε," "mumayenda"]
+   ["μὴ" "osa"]
+   ["ὡς" "monga"]
+   ["ἄσοφοι" "opusa"]
+   ["ἀλλ'" "koma"]
+   ["ὡς" "monga"]
+   ["σοφοί," "anzeru"]],
+  16
+  [["ἐξαγοραζόμενοι" "mukagula"]
+   ["τὸν" "[chiz.]"]
+   ["καιρόν," "nthawi"]
+   ["ὅτι" "chifukwa"]
+   ["αἱ" "[chiz.]"]
+   ["ἡμέραι" "masiku"]
+   ["πονηραί" "oipa"]
+   ["εἰσιν." "ndi"]],
+  17
+  [["διὰ" "chifukwa"]
+   ["τοῦτο" "ichi"]
+   ["μὴ" "osa"]
+   ["γίνεσθε" "mukhala"]
+   ["ἄφρονες," "opusa"]
+   ["ἀλλὰ" "koma"]
+   ["συνίετε" "muzindikire"]
+   ["τί" "chiyani"]
+   ["τὸ" "[chiz.]"]
+   ["θέλημα" "chifuniro"]
+   ["τοῦ" "[chiz.]"]
+   ["κυρίου." "wa Ambuye"]],
+  18
+  [["καὶ" "ndipo"]
+   ["μὴ" "osa"]
+   ["μεθύσκεσθε" "muledzera"]
+   ["οἴνῳ," "vinyo"]
+   ["ἐν" "mu"]
+   ["ᾧ" "imene"]
+   ["ἐστιν" "ndi"]
+   ["ἀσωτία," "masewera oipa"]
+   ["ἀλλὰ" "koma"]
+   ["πληροῦσθε" "mudzaze"]
+   ["ἐν" "mu"]
+   ["πνεύματι," "Mzimu"]],
+  19
+  [["λαλοῦντες" "poyankhula"]
+   ["ἑαυτοῖς" "kwa inu nokha"]
+   ["ψαλμοῖς" "masalimo"]
+   ["καὶ" "ndi"]
+   ["ὕμνοις" "nyimbo"]
+   ["καὶ" "ndi"]
+   ["ᾠδαῖς" "zoyimbira"]
+   ["πνευματικαῖς," "zamzimu"]
+   ["ᾄδοντες" "poimba"]
+   ["καὶ" "ndi"]
+   ["ψάλλοντες" "pokumba"]
+   ["τῇ" "[chiz.]"]
+   ["καρδίᾳ" "mtima"]
+   ["ὑμῶν" "wanu"]
+   ["τῷ" "[chiz.]"]
+   ["κυρίῳ," "kwa Ambuye"]],
+  20
+  [["εὐχαριστοῦντες" "poyamika"]
+   ["πάντοτε" "nthawi zonse"]
+   ["ὑπὲρ" "chifukwa cha"]
+   ["πάντων" "zonse"]
+   ["ἐν" "mu"]
+   ["ὀνόματι" "dzina"]
+   ["τοῦ" "[chiz.]"]
+   ["κυρίου" "wa Ambuye"]
+   ["ἡμῶν" "wathu"]
+   ["Ἰησοῦ" "Yesu"]
+   ["Χριστοῦ" "Khristu"]
+   ["τῷ" "[chiz.]"]
+   ["θεῷ" "kwa Mulungu"]
+   ["καὶ" "ndi"]
+   ["πατρί," "kwa Atate"]],
+  21
+  [["ὑποτασσόμενοι" "pomvera"]
+   ["ἀλλήλοις" "wina ndi mnzake"]
+   ["ἐν" "mu"]
+   ["φόβῳ" "mantha"]
+   ["Χριστοῦ." "wa Khristu"]],
+  22
+  [["αἱ" "[chiz.]"]
+   ["γυναῖκες" "akazi"]
+   ["τοῖς" "[chiz.]"]
+   ["ἰδίοις" "a eni"]
+   ["ἀνδράσιν" "kwa amuna"]
+   ["ὡς" "monga"]
+   ["τῷ" "[chiz.]"]
+   ["κυρίῳ," "Ambuye"]],
+  23
+  [["ὅτι" "chifukwa"]
+   ["ἀνήρ" "mwamuna"]
+   ["ἐστιν" "ndi"]
+   ["κεφαλὴ" "mutu"]
+   ["τῆς" "[chiz.]"]
+   ["γυναικὸς" "wa mkazi"]
+   ["ὡς" "monga"]
+   ["καὶ" "ndipo"]
+   ["ὁ" "[chiz.]"]
+   ["Χριστὸς" "Khristu"]
+   ["κεφαλὴ" "mutu"]
+   ["τῆς" "[chiz.]"]
+   ["ἐκκλησίας," "wa mpingo"]
+   ["αὐτὸς" "Iye mwini"]
+   ["σωτὴρ" "Wopulumutsa"]
+   ["τοῦ" "[chiz.]"]
+   ["σώματος." "wa thupi"]],
+  24
+  [["ἀλλὰ" "koma"]
+   ["ὡς" "monga"]
+   ["ἡ" "[chiz.]"]
+   ["ἐκκλησία" "mpingo"]
+   ["ὑποτάσσεται" "amamvera"]
+   ["τῷ" "[chiz.]"]
+   ["Χριστῷ," "Khristu"]
+   ["οὕτως" "momwemonso"]
+   ["καὶ" "ndipo"]
+   ["αἱ" "[chiz.]"]
+   ["γυναῖκες" "akazi"]
+   ["τοῖς" "[chiz.]"]
+   ["ἀνδράσιν" "amuna"]
+   ["ἐν" "mu"]
+   ["παντί." "chilichonse"]],
+  25
+  [["Οἱ" "[chiz.]"]
+   ["ἄνδρες," "amuna"]
+   ["ἀγαπᾶτε" "kondani"]
+   ["τὰς" "[chiz.]"]
+   ["γυναῖκας," "akazi"]
+   ["καθὼς" "monga momwe"]
+   ["καὶ" "ndipo"]
+   ["ὁ" "[chiz.]"]
+   ["Χριστὸς" "Khristu"]
+   ["ἠγάπησεν" "anakonda"]
+   ["τὴν" "[chiz.]"]
+   ["ἐκκλησίαν" "mpingo"]
+   ["καὶ" "ndipo"]
+   ["ἑαυτὸν" "yekha"]
+   ["παρέδωκεν" "anadzipereka"]
+   ["ὑπὲρ" "chifukwa cha"]
+   ["αὐτῆς," "ake"]],
+  26
+  [["ἵνα" "kuti"]
+   ["αὐτὴν" "iyi"]
+   ["ἁγιάσῃ" "aipatule"]
+   ["καθαρίσας" "wayayera"]
+   ["τῷ" "[chiz.]"]
+   ["λουτρῷ" "kusambitsidwa"]
+   ["τοῦ" "[chiz.]"]
+   ["ὕδατος" "madzi"]
+   ["ἐν" "ndi"]
+   ["ῥήματι," "mawu"]],
+  27
+  [["ἵνα" "kuti"]
+   ["παραστήσῃ" "aipereke"]
+   ["αὐτὸς" "iye"]
+   ["ἑαυτῷ" "kwa yekha"]
+   ["ἔνδοξον" "wodala"]
+   ["τὴν" "[chiz.]"]
+   ["ἐκκλησίαν," "mpingo"]
+   ["μὴ" "osati"]
+   ["ἔχουσαν" "yokhala ndi"]
+   ["σπίλον" "dontho"]
+   ["ἢ" "kapena"]
+   ["ῥυτίδα" "chikwangwala"]
+   ["ἤ" "kapena"]
+   ["τι" "chilichonse"]
+   ["τῶν" "[chiz.]"]
+   ["τοιούτων," "zotere"]
+   ["ἀλλ'" "koma"]
+   ["ἵνα" "kuti"]
+   ["ᾖ" "ikhale"]
+   ["ἁγία" "oyera"]
+   ["καὶ" "ndipo"]
+   ["ἄμωμος." "opanda chilema"]],
+  28
+  [["οὕτως" "momwemonso"]
+   ["ὀφείλουσιν" "amayenera"]
+   ["οἱ" "[chiz.]"]
+   ["ἄνδρες" "amuna"]
+   ["ἀγαπᾶν" "kukonda"]
+   ["τὰς" "[chiz.]"]
+   ["ἑαυτῶν" "awo"]
+   ["γυναῖκας" "akazi"]
+   ["ὡς" "monga"]
+   ["τὰ" "[chiz.]"]
+   ["ἑαυτῶν" "awo"]
+   ["σώματα." "thupi"]
+   ["ὁ" "[chiz.]"]
+   ["ἀγαπῶν" "wakonda"]
+   ["τὴν" "[chiz.]"]
+   ["ἑαυτοῦ" "wake"]
+   ["γυναῖκα" "mkazi"]
+   ["ἑαυτὸν" "yekha"]
+   ["ἀγαπᾷ," "amakonda"]],
+  29
+  [["οὐδεὶς" "palibe"]
+   ["γάρ" "pakuti"]
+   ["ποτε" "konse"]
+   ["τὴν" "[chiz.]"]
+   ["ἑαυτοῦ" "wake"]
+   ["σάρκα" "thupi"]
+   ["ἐμίσησεν," "anadana"]
+   ["ἀλλὰ" "koma"]
+   ["ἐκτρέφει" "amadyetsa"]
+   ["καὶ" "ndipo"]
+   ["θάλπει" "amatonza"]
+   ["αὐτήν," "imeneyo"]
+   ["καθὼς" "monga momwe"]
+   ["καὶ" "ndipo"]
+   ["ὁ" "[chiz.]"]
+   ["Χριστὸς" "Khristu"]
+   ["τὴν" "[chiz.]"]
+   ["ἐκκλησίαν," "mpingo"]],
+  30
+  [["ὅτι" "chifukwa"]
+   ["μέλη" "ziwalo"]
+   ["ἐσμὲν" "ndife"]
+   ["τοῦ" "[chiz.]"]
+   ["σώματος" "thupi"]
+   ["αὐτοῦ." "lake"]],
+  31
+  [["ἀντὶ" "chifukwa cha"]
+   ["τούτου" "ichi"]
+   ["καταλείψει" "adzasiya"]
+   ["ἄνθρωπος" "munthu"]
+   ["τὸν" "[chiz.]"]
+   ["πατέρα" "atate"]
+   ["καὶ" "ndipo"]
+   ["τὴν" "[chiz.]"]
+   ["μητέρα" "amayi"]
+   ["καὶ" "ndipo"]
+   ["προσκολληθήσεται" "adzamangidwa"]
+   ["τῇ" "[chiz.]"]
+   ["γυναικί," "mkazi"]
+   ["καὶ" "ndipo"]
+   ["ἔσονται" "adzakhala"]
+   ["οἱ" "[chiz.]"]
+   ["δύο" "awiri"]
+   ["εἰς" "mo"]
+   ["σάρκα" "thupi"]
+   ["μίαν." "mmodzi"]],
+  32
+  [["τὸ" "[chiz.]"]
+   ["μυστήριον" "chinsinsi"]
+   ["τοῦτο" "ichi"]
+   ["μέγα" "chachikulu"]
+   ["ἐστίν," "ndi"]
+   ["ἐγὼ" "ine"]
+   ["δὲ" "koma"]
+   ["λέγω" "ndinena"]
+   ["εἰς" "za"]
+   ["Χριστὸν" "Khristu"]
+   ["καὶ" "ndipo"]
+   ["εἰς" "za"]
+   ["τὴν" "[chiz.]"]
+   ["ἐκκλησίαν." "mpingo"]],
+  33
+  [["πλὴν" "komabe"]
+   ["καὶ" "ndipo"]
+   ["ὑμεῖς" "inu"]
+   ["οἱ" "[chiz.]"]
+   ["καθ'" "monga"]
+   ["ἕνα" "mmodzi"]
+   ["ἕκαστος" "aliyense"]
+   ["τὴν" "[chiz.]"]
+   ["ἑαυτοῦ" "wake"]
+   ["γυναῖκα" "mkazi"]
+   ["οὕτως" "motero"]
+   ["ἀγαπάτω" "akonde"]
+   ["ὡς" "monga"]
+   ["ἑαυτόν," "yekha"]
+   ["ἡ" "[chiz.]"]
+   ["δὲ" "koma"]
+   ["γυνὴ" "mkazi"]
+   ["ἵνα" "kuti"]
+   ["φοβῆται" "aope"]
+   ["τὸν" "[chiz.]"]
+   ["ἄνδρα." "mwamuna"]]}}
